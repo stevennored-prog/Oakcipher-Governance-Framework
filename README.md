@@ -42,7 +42,7 @@ Audio Presentation (YouTube): __________________________
 
 Citation
 
-Nored, Steven Layne. The Oakcipher Governance Framework: The Architecture of Governance—A Constitutional Architecture for Intelligent Systems. Version 1.0. Oakcipher Holdings LLC, 2026.
+The Oakcipher Governance Framework: The Architecture of Governance—A Constitutional Architecture for Intelligent Systems. Version 1.0. Oakcipher Holdings LLC, 2026.
 
 License
 
