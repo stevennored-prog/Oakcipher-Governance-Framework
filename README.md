@@ -1,6 +1,6 @@
 # Oakcipher-Governance-Framework
 
-The Architecture of Governance: A Constitutional Architecture for Intelligent Systems Canonical Publication — Version 1.0 Author: Steven Layne Nored Organization: Oakcipher Holdings LLC
+The Architecture of Governance: A Constitutional Architecture for Intelligent Systems Canonical Publication — Version 1.0 Oakcipher Holdings LLC
 
 Overview
 
