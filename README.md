@@ -1,6 +1,6 @@
 # Oakcipher-Governance-Framework
 
-The Architecture of Governance: A Constitutional Architecture for Intelligent Systems Canonical Publication — Version 1.0 Nored Bodyworks LLC
+The Architecture of Governance: A Constitutional Architecture for Intelligent Systems Canonical Publication — Version 1.0 Steven L Nored LLC
 
 Overview
 
@@ -42,7 +42,7 @@ Audio Presentation (YouTube): __________________________
 
 Citation
 
-The Oakcipher Governance Framework: The Architecture of Governance—A Constitutional Architecture for Intelligent Systems. Version 1.0. Oakcipher Holdings LLC, 2026.
+The Oakcipher Governance Framework: The Architecture of Governance—A Constitutional Architecture for Intelligent Systems. Version 1.0. Steven L Nored LLC, 2026.
 
 License
 
